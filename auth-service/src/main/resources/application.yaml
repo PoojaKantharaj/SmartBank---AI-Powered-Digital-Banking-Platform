@@ -9,9 +9,8 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5433/smartbank_auth
     username: smartbank_user
-    password: root
+    password: ${DB_PASSWORD}
     driver-class-name: org.postgresql.Driver
-
   jpa:
     hibernate:
       ddl-auto: update
@@ -20,8 +19,9 @@ spring:
       hibernate:
         format_sql: true
 
+
 jwt:
-  secret: w1/eGpblvKT2BlQm6cuWiymB6uv3wkX3HzUn+Hdyn54=
+  secret: ${JWT_SECRET}
   expiration: 900000
 
 eureka:
